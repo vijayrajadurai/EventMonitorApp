@@ -66,8 +66,7 @@ fun DeviceMonitorContent(
         LazyColumn(
             modifier = Modifier
                 .safeDrawingPadding()
-                .padding(16.dp)
-                .border(1.dp, MaterialTheme.colorScheme.outlineVariant, RoundedCornerShape(20.dp)),
+                .padding(16.dp),
             contentPadding = PaddingValues(12.dp)
         ) {
             item {
